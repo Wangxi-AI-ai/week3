@@ -1,0 +1,3 @@
+/home/wsl2/ArmorDetector/build/CMakeFiles/armor_detector.dir
+/home/wsl2/ArmorDetector/build/CMakeFiles/edit_cache.dir
+/home/wsl2/ArmorDetector/build/CMakeFiles/rebuild_cache.dir
